@@ -104,6 +104,7 @@ footer a{color:rgba(247,242,231,.8);text-underline-offset:3px;margin-left:.9em}
 @media(max-width:600px){.hero{background:linear-gradient(180deg,rgba(15,18,14,.45) 0%,rgba(10,13,9,0) 18%,rgba(10,13,9,.1) 42%,rgba(10,13,9,.88) 62%,rgba(10,13,9,.95) 100%),var(--hero) 0 100%/auto 130%}}
 @media(max-width:480px){nav{padding:1.1rem 1rem}nav .navright{gap:.8rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+footer a{display:inline-block;line-height:1.5}
 </style>
 </head>
 <body>
@@ -171,7 +172,7 @@ footer a{color:rgba(247,242,231,.8);text-underline-offset:3px;margin-left:.9em}
 <h2 class="it i18n" data-de="Vielleicht ist genau diese Reise<br>der Anfang von etwas Großem." data-en="Maybe this is the trip<br>that starts something big.">Vielleicht ist genau diese Reise<br>der Anfang von etwas Großem.</h2>
 <a class="btn i18n" data-de="Jetzt unverbindlich anfragen" data-en="Enquire now, no obligation" href="#anfrage">Jetzt unverbindlich anfragen</a></div></section>
 
-<footer>© Travel 2 Transform · Jenny Wierzbicki · Tansania &amp; Sansibar<br><a class="i18n" data-de="Impressum" data-en="Legal notice" href="impressum.html">Impressum</a><a class="i18n" data-de="Datenschutz" data-en="Privacy" href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a></footer>
+<footer><a class="i18n" data-de="Vertrag widerrufen" data-en="Withdraw from contract" href="widerruf.html#widerrufen" style="display:inline-block;border:1px solid rgba(247,242,231,.7);color:#F7F2E7;text-decoration:none;padding:.35rem 1.1rem;border-radius:3px;font-size:.8rem;font-weight:500;margin:0 0 .8rem">Vertrag widerrufen</a><br>© Travel 2 Transform · Jenny Wierzbicki · Tansania &amp; Sansibar<br><a class="i18n" data-de="Impressum" data-en="Legal notice" href="impressum.html">Impressum</a> <a class="i18n" data-de="Datenschutz" data-en="Privacy" href="datenschutz.html">Datenschutz</a> <a href="agb.html">AGB</a> <a class="i18n" data-de="Widerrufsbelehrung" data-en="Right of withdrawal" href="widerruf.html#belehrung">Widerrufsbelehrung</a></footer>
 <script>
 function setLang(l){document.querySelectorAll('.i18n').forEach(function(e){var t=e.getAttribute('data-'+l);if(t!==null)e.innerHTML=t});document.documentElement.lang=l;
 ['de','en'].forEach(function(x){document.getElementById('btn-'+x).classList.toggle('active',x===l)})}
